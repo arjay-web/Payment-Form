@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        form {
+            border: 1px solid #cccccc;
+            border-radius: 10px;
+            padding: 10px;
+            width: 300px;
+        }
+        .info label {
+            display: block;
+            margin: 4px 0;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <h1>Payment form</h1>
+        <p>Please complete all required (*) fields.</p>
+        <section>
+            <h2>Contact information</h2>
+            <fieldset>
+                <legend>Title</legend>
+                <p>
+                    <input type="radio" name="title" id="title_1" value="A">
+                    <label for="title_1">Ace</label>
+                </p>
+                <p>
+                    <input type="radio" name="title" id="title_2" value="K">
+                    <label for="title_2">King</label>
+                </p>
+                <p>
+                    <input type="radio" name="title" id="title_3" value="Q">
+                    <label for="title_3">Queen</label>
+                </p>    
+            </fieldset>
+            <p class="info">
+                <label for="name">Name *:</label>
+                <input type="text" name="username" id="name" required>
+            </p>
+            <p class="info">
+                <label for="mail">Email *:</label>
+                <input type="enail" name="usermail" id="maild" required>
+            </p>
+            <p class="info">
+                <label for="pwd">Password *:</label>
+                <input type="password" name="password" id="pwd" required>
+            </p>
+        </section>
+        <section>
+            <h2>Payment information</h2>
+            <p class="info">
+                <label for="card">
+                    <span>Card type:</span>
+                </label>
+                <select name="user-card" id="card">
+                    <option value="Visa">Visa</option>
+                    <option value="Mastercard">Mastercard</option>
+                    <option value="American Express">American Express</option>
+                </select>
+            </p>
+            <p class="info">
+                <label for="number">Card Number *:</label>
+                <input type="tel" id="number" name="card-number" required>
+            </p>
+            <p class="info">
+                <label for="expiration">Expiration Date *:</label>
+                <input 
+                type="text" 
+                name="expiration" 
+                id="expiration"
+                required
+                placeholder="MM/YY"
+                pattern="^(0[1-9]|1[0-2])\/([0-9]{2})$">
+            </p>
+        </section>
+        <section>
+            <p>
+                <button type="submit">Validate the payment</button>
+            </p>
+        </section>
+    </form>
+</body>
+</html>
